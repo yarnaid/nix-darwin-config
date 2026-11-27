@@ -59,6 +59,9 @@
     ];
     # Add brews (packages)
     brews = [
+      "espeak-ng"
+      "pcaudiolib"
+      "witr"
       "golangci-lint"
       "redis"
       "tree-sitter-cli"
@@ -197,6 +200,11 @@
     ];
     # Add casks (macOS applications)
     casks = [
+      "hammerspoon"
+      "firefox"
+      "tcp-viewer"
+      "path-finder"
+      "firefox"
       "zen"
       "mist"
       "steam"

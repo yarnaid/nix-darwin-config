@@ -88,7 +88,7 @@
     # file viewer" setting writes this key to com.binarynights.ForkLift, hijacking
     # every app's "Show in Finder". ForkLift only writes it on its toggle (not on
     # launch), so asserting Finder here wins durably without a fight.
-    NSGlobalDomain.NSFileViewer = "com.apple.finder";
+    NSGlobalDomain.NSFileViewer = "com.cocoatech.PathFinder";
   };
   system.defaults.NSGlobalDomain.AppleInterfaceStyleSwitchesAutomatically = true;
   system.defaults.NSGlobalDomain.AppleMeasurementUnits = "Centimeters";
@@ -148,7 +148,7 @@
     # resolve via the more-specific public.folder anyway.
     duti=/opt/homebrew/bin/duti
     user=yarnaid
-    finder=com.apple.finder
+    finder=com.cocoatech.PathFinder
     uti=public.folder
     if [ ! -x "$duti" ]; then
       echo "[defaultFolderHandler] $duti not installed yet; will run on next switch"

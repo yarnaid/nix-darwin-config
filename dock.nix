@@ -9,9 +9,11 @@
   system.defaults.dock = {
     persistent-apps = [
       # { app = "/Applications/ForkLift.app"; }
+      { app = "/Applications/Path Finder.app/"; }
       # { app = "/Applications/Orion.app"; }
       # { app = "/Applications/Vivaldi.app"; }
       # { app = "/Applications/Brave Browser.app"; }
+      { app = "/Applications/Zen.app/"; }
       { app = "/Applications/Safari.app"; }
       { app = "/Applications/Proton Mail.app"; }
       # { app = "/Applications/Google Chrome.app"; }
@@ -39,10 +41,10 @@
       # { app = "/Applications/WezTerm.app"; }
       # { app = "/Applications/Cursor.app"; }
       # { app = "/Applications/Antigravity.app"; }
-      { app = "/Applications/Zed.app"; }
+      # { app = "/Applications/Zed.app"; }
       { app = "/Applications/Visual Studio Code.app"; }
       { app = "/Applications/iTerm.app"; }
-      { app = "/Applications/supacode.app/"; }
+      # { app = "/Applications/supacode.app/"; }
       # { app = "/Applications/Setapp/Maestri.app"; }
 
       {
@@ -52,7 +54,7 @@
       }
 
       { app = "/System/Applications/System Settings.app"; }
-      # { app = "/Applications/ProcessSpy.app"; }
+      { app = "/Applications/ProcessSpy.app"; }
       { app = "/System/Applications/Utilities/Activity Monitor.app"; }
 
       {
@@ -64,11 +66,11 @@
       # { app = "/Applications/Todoist.app"; }
       { app = "/Applications/Things3.app"; }
       { app = "/Applications/DEVONthink.app"; }
-      { app = "/Applications/Tana Outliner.app"; }
+      # { app = "/Applications/Tana Outliner.app"; }
       { app = "/Applications/Obsidian.app"; }
-      { app = "/Applications/Proton Pass.app"; }
+      # { app = "/Applications/Proton Pass.app"; }
       { app = "/Applications/NetNewsWire.app"; }
-      { app = "/Applications/Clop.app"; }
+      # { app = "/Applications/Clop.app"; }
 
       # Safari Web App for Home Assistant (http://192.168.20.32:8123).
       # Created via Safari "Add to Dock" — the bundle is NOT reproduced by nix,

@@ -62,6 +62,7 @@
     "Vimlike" = 1584519802;
     "StopTheMadness Pro" = 6471380298;
     "Kagi for Safari" = 1622835804;
+    "Tab Suspender" = 1495356253;
     # "Hover for Safari" = 1540705431;
     # "Karma" = 1481191441;
     "Fakespot" = 1592541616;
